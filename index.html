@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ember & Crema | Specialty Coffee Roastery & Study Lounge</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+
+  <!-- Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="Ember and Crema Home">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D98A3C" stroke-width="2">
+          <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+          <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+          <line x1="6" y1="2" x2="6" y2="4"/>
+          <line x1="10" y1="2" x2="10" y2="4"/>
+          <line x1="14" y1="2" x2="14" y2="4"/>
+        </svg>
+        Ember <span>&</span> Crema
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services & Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="live-badge">
+            <span class="live-dot"></span>
+            <span>Small-Batch Roasting Live • Open Daily 7:00 AM – 11:00 PM</span>
+          </div>
+          <h1>Craft Coffee, Warm Walnut & <em>Deep Focus.</em></h1>
+          <p>
+            Single-origin specialty espresso paired with sound-damped study pods, warm Edison drop-lighting, and freshly laminated morning pastries.
+          </p>
+          <div class="hero-actions">
+            <a href="services.html" class="btn btn-primary">Explore Menu & Services</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <strong>92+ SCA</strong>
+              <span>Specialty Grade Beans</span>
+            </div>
+            <div class="stat-item">
+              <strong>300 Mbps</strong>
+              <span>Dedicated Study Fiber</span>
+            </div>
+            <div class="stat-item">
+              <strong>18 Pods</strong>
+              <span>Power-Equipped Booths</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D Flip Signature Creations -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Interactive Tasting Bar</span>
+          <h2>Signature House Creations</h2>
+          <p>Hover or tap any drink card to flip it in 3D and inspect roast origin, caffeine intensity, and barista tasting notes.</p>
+        </div>
+
+        <div class="flip-grid">
+          <!-- Card 1 -->
+          <article class="flip-card" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="images/coffe-cup.avif" alt="Smoked Maple Cortado">
+                <div class="flip-front-body">
+                  <div>
+                    <div class="flip-front-top">
+                      <h3>Smoked Maple Cortado</h3>
+                      <span class="price-tag">$4.75</span>
+                    </div>
+                    <p class="menu-desc">Double ristretto balanced with velvety micro-foam and charred Vermont maple.</p>
+                  </div>
+                  <span class="flip-hint">↻ Hover or tap card for roast profile</span>
+                </div>
+              </div>
+              <div class="flip-back">
+                <div>
+                  <span class="eyebrow">Origin: Ethiopia Yirgacheffe</span>
+                  <h3>Tasting & Brew Specs</h3>
+                  <p class="menu-desc" style="margin-top:0.6rem;">Notes of dark cocoa, toasted pecan, and warm maple smoke extracted at 93°C.</p>
+                  <div class="meter-group">
+                    <div class="meter-label"><span>Caffeine Kick</span><span>85%</span></div>
+                    <div class="meter-track"><div class="meter-fill" style="width: 85%;"></div></div>
+                  </div>
+                  <div class="meter-group">
+                    <div class="meter-label"><span>Roast Depth</span><span>70%</span></div>
+                    <div class="meter-track"><div class="meter-fill" style="width: 70%;"></div></div>
+                  </div>
+                </div>
+                <a href="services.html" class="btn btn-primary">Order in Menu</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="flip-card" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="images/cold-brew.avif" alt="Amber Cold Brew Tonic">
+                <div class="flip-front-body">
+                  <div>
+                    <div class="flip-front-top">
+                      <h3>Amber Cold Brew Tonic</h3>
+                      <span class="price-tag">$5.25</span>
+                    </div>
+                    <p class="menu-desc">18-hour slow-dripped concentrate layered over botanical tonic and blood orange peel.</p>
+                  </div>
+                  <span class="flip-hint">↻ Hover or tap card for roast profile</span>
+                </div>
+              </div>
+              <div class="flip-back">
+                <div>
+                  <span class="eyebrow">Origin: Colombia Huila</span>
+                  <h3>Tasting & Brew Specs</h3>
+                  <p class="menu-desc" style="margin-top:0.6rem;">Crisp citrus sparkle with zero bitterness, steeped cold for maximum smoothness.</p>
+                  <div class="meter-group">
+                    <div class="meter-label"><span>Caffeine Kick</span><span>95%</span></div>
+                    <div class="meter-track"><div class="meter-fill" style="width: 95%;"></div></div>
+                  </div>
+                  <div class="meter-group">
+                    <div class="meter-label"><span>Citrus Brightness</span><span>90%</span></div>
+                    <div class="meter-track"><div class="meter-fill" style="width: 90%;"></div></div>
+                  </div>
+                </div>
+                <a href="services.html" class="btn btn-primary">Order in Menu</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="flip-card" tabindex="0">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="images/latte.avif" alt="Cardamom Honeycomb Latte">
+                <div class="flip-front-body">
+                  <div>
+                    <div class="flip-front-top">
+                      <h3>Cardamom Latte</h3>
+                      <span class="price-tag">$5.50</span>
+                    </div>
+                    <p class="menu-desc">Freshly crushed green cardamom pods infused into house espresso with crisp honeycomb.</p>
+                  </div>
+                  <span class="flip-hint">↻ Hover or tap card for roast profile</span>
+                </div>
+              </div>
+              <div class="flip-back">
+                <div>
+                  <span class="eyebrow">Origin: Guatemala Antigua</span>
+                  <h3>Tasting & Brew Specs</h3>
+                  <p class="menu-desc" style="margin-top:0.6rem;">Aromatic spice warmth paired with caramelized wildflower honey and oat or dairy milk.</p>
+                  <div class="meter-group">
+                    <div class="meter-label"><span>Caffeine Kick</span><span>75%</span></div>
+                    <div class="meter-track"><div class="meter-fill" style="width: 75%;"></div></div>
+                  </div>
+                  <div class="meter-group">
+                    <div class="meter-label"><span>Sweetness Balance</span><span>80%</span></div>
+                    <div class="meter-track"><div class="meter-fill" style="width: 80%;"></div></div>
+                  </div>
+                </div>
+                <a href="services.html" class="btn btn-primary">Order in Menu</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scroll-Snap Guest Reviews -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Community Notes</span>
+          <h2>Loved by Regulars & Night-Owl Coders</h2>
+          <p>Swipe horizontally across verified guest impressions from our daily roastery and study lounge.</p>
+        </div>
+
+        <div class="reviews-track">
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"The dark walnut booths and warm drop-lighting make this the only cafe where I can actually finish a 4-hour coding sprint without eye strain. Their Smoked Maple Cortado is unmatched."</p>
+            <div class="reviewer"><strong>Zainab R.</strong> — Software Engineering Student</div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"We booked Ember & Crema's mobile espresso bar for our annual tech symposium. Every single latte had crisp microfoam and guests couldn't stop talking about the cardamom syrup."</p>
+            <div class="reviewer"><strong>Hamza T.</strong> — Event Organizer</div>
+          </article>
+
+          <article class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>"Finally a specialty coffee shop that takes both extraction science and quiet acoustics seriously. Zero loud blenders interrupting your focus, and the almond croissants are flaky perfection."</p>
+            <div class="reviewer"><strong>Dr. Farhan M.</strong> — University Lecturer</div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="margin-bottom:1rem;">Ember <span>&</span> Crema</a>
+          <p style="font-size:0.92rem;">Small-batch specialty coffee roastery, artisan pastry kitchen, and acoustic study lounge crafted for thinkers and makers.</p>
+        </div>
+        <div>
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services & Menu</a></li>
+            <li><a href="about.html">About & Roastery</a></li>
+            <li><a href="contact.html">Contact & Location</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Lounge Hours</h4>
+          <ul class="footer-links">
+            <li>Mon – Thu: 7:00 AM – 11:00 PM</li>
+            <li>Fri – Sat: 7:00 AM – 12:30 AM</li>
+            <li>Sunday: 8:00 AM – 10:00 PM</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 Ember & Crema Specialty Coffee Co. Built with Pure Semantic HTML5 & CSS3.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

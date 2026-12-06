@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services & Menu | Ember & Crema</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="close"></div>
+
+    <header class="site-header">
+      <div class="container nav-wrapper">
+        <a href="index.html" class="brand-logo">
+          <svg
+            width="28"
+            height="28"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#D98A3C"
+            stroke-width="2"
+          >
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+            <line x1="6" y1="2" x2="6" y2="4" />
+            <line x1="10" y1="2" x2="10" y2="4" />
+            <line x1="14" y1="2" x2="14" y2="4" />
+          </svg>
+          Ember <span>&</span> Crema
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+        <label
+          for="nav-toggle"
+          class="nav-toggle-label"
+          aria-label="Toggle Menu"
+        >
+          <span></span><span></span><span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html" class="active">Services & Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-banner">
+        <div class="container">
+          <span class="eyebrow">Hospitality & Craft</span>
+          <h1>Our Services & Menu</h1>
+          <p>
+            From acoustic co-working booths and corporate espresso catering to
+            our full small-batch beverage and bakery menu.
+          </p>
+        </div>
+      </section>
+
+      <!-- 4 Core Services -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">What We Offer</span>
+            <h2>Beyond the Coffee Cup</h2>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-box">
+              <div class="service-icon">☕</div>
+              <h3>Specialty Slow-Bar</h3>
+              <p class="menu-desc" style="margin-top: 0.6rem">
+                Precision V60 pour-overs, Chemex carafes, and 9-bar
+                single-origin espresso dialed in every morning.
+              </p>
+            </article>
+
+            <article class="service-box">
+              <div class="service-icon">💻</div>
+              <h3>Acoustic Study Pods</h3>
+              <p class="menu-desc" style="margin-top: 0.6rem">
+                Sound-baffled walnut booths with dual power outlets, 300 Mbps
+                fiber, and bottomless filter coffee passes.
+              </p>
+            </article>
+
+            <article class="service-box">
+              <div class="service-icon">🚐</div>
+              <h3>Event Espresso Cart</h3>
+              <p class="menu-desc" style="margin-top: 0.6rem">
+                Full mobile La Marzocco espresso bar with two dedicated baristas
+                for university conferences and weddings.
+              </p>
+            </article>
+
+            <article class="service-box">
+              <div class="service-icon">🎓</div>
+              <h3>Barista Workshops</h3>
+              <p class="menu-desc" style="margin-top: 0.6rem">
+                Weekend hands-on masterclasses covering espresso calibration,
+                milk texturing, and tulip/rosetta latte art.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Full Menu -->
+      <section class="section section-alt">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Full Menu</span>
+            <h2>Drinks & Artisan Bakery</h2>
+            <p>
+              Browse our full selection of specialty coffee, cold drinks, and
+              fresh pastries.
+            </p>
+          </div>
+
+          <div class="menu-grid">
+            <!-- Item 1 -->
+            <article class="menu-card">
+              <img
+                src="images/esspresso.avif"
+                alt="Velvet Flat White"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3>Velvet Flat White</h3>
+                  <div class="menu-prices">
+                    <span class="menu-price">Regular (8oz) $4.25</span>
+                    <span class="menu-price">Large + Croissant $7.25</span>
+                  </div>
+                </div>
+                <p class="menu-desc">
+                  Double ristretto folded into glossy steamed whole or oat milk
+                  with rich crema.
+                </p>
+                <details class="nutrition-details">
+                  <summary>Nutrition & Allergens</summary>
+                  <p>
+                    140 kcal • 130 mg caffeine • Contains dairy (Oat/Almond milk
+                    free swap available).
+                  </p>
+                </details>
+              </div>
+            </article>
+
+            <!-- Item 2 -->
+            <article class="menu-card">
+              <img
+                src="images/coffe-cup.avif"
+                alt="Smoked Maple Cortado"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3>Smoked Maple Cortado</h3>
+                  <div class="menu-prices">
+                    <span class="menu-price">Regular (8oz) $4.75</span>
+                    <span class="menu-price">Large + Croissant $7.75</span>
+                  </div>
+                </div>
+                <p class="menu-desc">
+                  Equal parts bold Ethiopian espresso and textured milk kissed
+                  with charred maple syrup.
+                </p>
+                <details class="nutrition-details">
+                  <summary>Nutrition & Allergens</summary>
+                  <p>
+                    165 kcal • 135 mg caffeine • Contains dairy • Gluten-free.
+                  </p>
+                </details>
+              </div>
+            </article>
+
+            <!-- Item 3 -->
+            <article class="menu-card">
+              <img
+                src="images/cold-brew.avif"
+                alt="Kyoto Drip Cold Brew"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3>Kyoto Drip Cold Brew</h3>
+                  <div class="menu-prices">
+                    <span class="menu-price">Regular (8oz) $5.00</span>
+                    <span class="menu-price">Large + Croissant $8.00</span>
+                  </div>
+                </div>
+                <p class="menu-desc">
+                  Slow-dripped drop-by-drop over 16 hours for dark chocolate
+                  depth and zero acidity.
+                </p>
+                <details class="nutrition-details">
+                  <summary>Nutrition & Allergens</summary>
+                  <p>15 kcal • 210 mg caffeine • Vegan & dairy-free.</p>
+                </details>
+              </div>
+            </article>
+
+            <!-- Item 4 -->
+            <article class="menu-card">
+              <img
+                src="images/latte.avif"
+                alt="Salted Caramel Shakerato"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3>Salted Caramel Shakerato</h3>
+                  <div class="menu-prices">
+                    <span class="menu-price">Regular (8oz) $5.40</span>
+                    <span class="menu-price">Large + Croissant $8.40</span>
+                  </div>
+                </div>
+                <p class="menu-desc">
+                  Hot double espresso hard-shaken over ice with sea-salt caramel
+                  and vanilla bean foam.
+                </p>
+                <details class="nutrition-details">
+                  <summary>Nutrition & Allergens</summary>
+                  <p>210 kcal • 140 mg caffeine • Contains dairy.</p>
+                </details>
+              </div>
+            </article>
+
+            <!-- Item 5 -->
+            <article class="menu-card">
+              <img
+                src="images/Bakery.avif"
+                alt="Roasted Almond Croissant"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3>Roasted Almond Croissant</h3>
+                  <div class="menu-prices">
+                    <span class="menu-price">Per item $3.95</span>
+                    <span class="menu-price">2-Pack $6.95</span>
+                  </div>
+                </div>
+                <p class="menu-desc">
+                  27-layer cultured butter pastry filled with house almond
+                  frangipane and toasted flakes.
+                </p>
+                <details class="nutrition-details">
+                  <summary>Nutrition & Allergens</summary>
+                  <p>
+                    380 kcal • Contains wheat gluten, tree nuts (almonds), eggs,
+                    and dairy.
+                  </p>
+                </details>
+              </div>
+            </article>
+
+            <!-- Item 6 -->
+            <article class="menu-card">
+              <img
+                src="images/pour-over_coffee.avif"
+                alt="Espresso Tiramisu Cup"
+              />
+              <div class="menu-card-body">
+                <div class="menu-card-header">
+                  <h3>House Espresso Tiramisu</h3>
+                  <div class="menu-prices">
+                    <span class="menu-price">Cup $5.75</span>
+                    <span class="menu-price">With Espresso $8.75</span>
+                  </div>
+                </div>
+                <p class="menu-desc">
+                  Savoiardi biscuits soaked in dark-roast espresso layered with
+                  whipped mascarpone and cocoa.
+                </p>
+                <details class="nutrition-details">
+                  <summary>Nutrition & Allergens</summary>
+                  <p>
+                    420 kcal • 65 mg caffeine • Contains dairy, eggs, wheat.
+                  </p>
+                </details>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Study & Catering Packages Comparison Table -->
+      <section class="section">
+        <div class="container">
+          <div class="section-header">
+            <span class="eyebrow">Passes & Packages</span>
+            <h2>Study Lounge & Event Rates</h2>
+            <p>
+              Transparent flat-rate packages for students, remote professionals,
+              and campus or corporate events.
+            </p>
+          </div>
+
+          <div class="table-wrap">
+            <table class="styled-table">
+              <thead>
+                <tr>
+                  <th>Package Tier</th>
+                  <th>Duration & Access</th>
+                  <th>Coffee & Food Perks</th>
+                  <th>Rate</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Scholar Day Pass</strong></td>
+                  <td>6 Hours Guaranteed Walnut Pod + Fiber Wi-Fi</td>
+                  <td>1 Specialty Drink + Bottomless Filter Coffee</td>
+                  <td><strong>$12 / day</strong></td>
+                  <td>
+                    <a
+                      href="contact.html"
+                      class="btn btn-outline"
+                      style="padding: 0.45rem 1rem; font-size: 0.84rem"
+                      >Inquire</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Finals Week Bundle</strong></td>
+                  <td>5 Full Days Priority Booth Access</td>
+                  <td>2 Drinks Daily + 1 Morning Croissant Daily</td>
+                  <td><strong>$49 / week</strong></td>
+                  <td>
+                    <a
+                      href="contact.html"
+                      class="btn btn-outline"
+                      style="padding: 0.45rem 1rem; font-size: 0.84rem"
+                      >Inquire</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Weekend Barista Lab</strong></td>
+                  <td>3-Hour Hands-On Espresso & Latte Art Class</td>
+                  <td>250g Fresh Roasted Beans + Certificate</td>
+                  <td><strong>$35 / seat</strong></td>
+                  <td>
+                    <a
+                      href="contact.html"
+                      class="btn btn-outline"
+                      style="padding: 0.45rem 1rem; font-size: 0.84rem"
+                      >Inquire</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td><strong>Mobile Espresso Cart</strong></td>
+                  <td>4-Hour On-Site Event Service (Up to 80 Guests)</td>
+                  <td>2 Baristas + Custom Branded Cups + Full Menu</td>
+                  <td><strong>$380 / event</strong></td>
+                  <td>
+                    <a
+                      href="contact.html"
+                      class="btn btn-outline"
+                      style="padding: 0.45rem 1rem; font-size: 0.84rem"
+                      >Get Quote</a
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-bottom">
+          © 2026 Ember & Crema Specialty Coffee Co. •
+          <a href="index.html" style="color: #d98a3c">Back to Home</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

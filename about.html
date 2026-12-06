@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us & Roastery | Ember & Crema</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="close"></div>
+
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#D98A3C" stroke-width="2">
+          <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+          <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+          <line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/>
+        </svg>
+        Ember <span>&</span> Crema
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input">
+      <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services & Menu</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Our Story & Philosophy</span>
+        <h1>Roasted in Small Batches, Built for Quiet Minds</h1>
+        <p>Founded by coffee roasters and architects tired of noisy, fluorescent-lit cafes.</p>
+      </div>
+    </section>
+
+    <!-- Editorial Split Story -->
+    <section class="section">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow">Since 2022</span>
+          <h2 style="font-size:2.4rem; margin-bottom:1rem;">Why We Combined a Micro-Roastery With a Study Sanctuary</h2>
+          <p class="menu-desc">
+            Most coffee shops force you to choose between great espresso and a peaceful place to work. At <strong>Ember & Crema</strong>, we engineered both from the ground up.
+          </p>
+          <p class="menu-desc">
+            Every morning at 6:30 AM, we roast direct-trade Arabica lots on our 15kg cast-iron drum roaster, while our acoustic dark-walnut booths, warm 2700K Edison drop-lights, and isolated espresso bar keep background noise below a gentle library hum.
+          </p>
+          <div style="display:flex; gap:1rem; margin-top:1.5rem;">
+            <a href="services.html" class="btn btn-primary">Explore Our Menu</a>
+            <a href="contact.html" class="btn btn-outline">Visit the Lounge</a>
+          </div>
+        </div>
+        <img src="images/pour-over_coffee.avif" alt="Hand Pour Over Coffee Brewing" class="split-img">
+      </div>
+    </section>
+
+    <!-- Pure-CSS Draggable Comparison Slider -->
+    <section class="section section-alt">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow">Interactive Comparison</span>
+          <h2 style="font-size:2.2rem; margin-bottom:1rem;">From Raw Harvest to Warm Walnut Lounge</h2>
+          <p class="menu-desc">
+            Drag the bottom-right resize handle of the amber divider line horizontally to compare our single-origin roasted beans against the finished dark-wood interior they inspire.
+          </p>
+          <ul class="perk-list">
+            <li>100% Specialty Arabica scored 88–92+ by certified Q-Graders</li>
+            <li>Handcrafted dark walnut tables with warm drop-lighting</li>
+            <li>Zero artificial syrups—every infusion is brewed in-house</li>
+          </ul>
+        </div>
+
+        <div class="compare-box" aria-label="Interactive Before and After Comparison">
+          <div class="compare-overlay">
+            <span class="compare-label left">Small-Batch Roast</span>
+          </div>
+          <span class="compare-label right">Walnut Drop-Lit Lounge</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric CSS Grid Interior Gallery -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Inside the Space</span>
+          <h2>Crafted Textures & Warm Drop-Lighting</h2>
+          <p>Take a visual tour of our espresso bar, quiet study pods, and morning pastry counter.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item wide tall">
+            <img src="images/cafe-launge.avif" alt="Main Walnut Lounge">
+            <figcaption class="gallery-caption">Main Study Hall — Dark Walnut Timber & Warm Drop-Lights</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/esspresso.avif" alt="Espresso Extraction">
+            <figcaption class="gallery-caption">9-Bar Precision Extraction</figcaption>
+          </figure>
+          <figure class="gallery-item">
+            <img src="images/Bakery.avif" alt="Fresh Bakery">
+            <figcaption class="gallery-caption">6:00 AM Viennoiserie Bake</figcaption>
+          </figure>
+          <figure class="gallery-item wide">
+            <img src="images/coffee-beans.avif" alt="Single Origin Beans">
+            <figcaption class="gallery-caption">Direct-Trade Micro-Lot Roast Selection</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        © 2026 Ember & Crema Specialty Coffee Co. • <a href="index.html" style="color:#D98A3C;">Back to Home</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
